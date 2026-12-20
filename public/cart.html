@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FASHION — Корзина</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="header__logo">
+        <img class="header__logo-icon" src="logo_f.png" alt="FASHION logo">
+        <span>FASHION</span>
+      </a>
+      <button class="header__burger burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="main-nav">
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+      </button>
+      <nav class="header__nav nav" id="main-nav">
+        <ul class="nav__list">
+          <li class="nav__item"><a href="index.html" class="nav__link">ГЛАВНАЯ</a></li>
+          <li class="nav__item"><a href="catalog.html" class="nav__link">КАТАЛОГ</a></li>
+          <li class="nav__item"><a href="cart.html" class="nav__link nav__link_active" aria-current="page">КОРЗИНА <span id="cart-count"></span></a></li>
+          <li class="nav__item"><a href="contacts.html" class="nav__link">КОНТАКТЫ</a></li>
+          <li class="nav__item"><a href="account.html" id="account-link" class="button button_theme_primary button_size_s">ВОЙТИ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main">
+    <div class="container">
+      <section class="section">
+        <h1 class="section__title">ВАША КОРЗИНА</h1>
+        <p id="cart-message" class="notice" role="status" hidden></p><div id="cart-list"></div></section>
+
+      <section class="section info-columns">
+        <div class="info-box">
+          <h2 class="info-box__title">Условия доставки и возврата</h2>
+          <ul class="styled-list">
+            <li>Бесплатная курьерская доставка с примеркой при заказе от 5 000 ₽.</li>
+            <li>Оплата картой онлайн или при получении после примерки.</li>
+            <li>Возврат и обмен товара в течение 30 дней без объяснения причин.</li>
+          </ul>
+        </div>
+        <div class="info-box">
+          <h2 class="info-box__title">Этапы получения заказа</h2>
+          <ol class="styled-list">
+            <li>Заполните контактные данные и адрес доставки в форме ниже.</li>
+            <li>Дождитесь SMS-уведомления о передаче посылки курьеру.</li>
+            <li>Примерьте вещи и оплатите только те позиции, которые подошли.</li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2 class="section__title">ОФОРМЛЕНИЕ ДОСТАВКИ</h2><p class="page-subtitle">Учебный заказ: оплата не списывается. Войдите в аккаунт для покупки.</p>
+        <form class="form-card" id="checkout-form" action="/api/order" method="post">
+          <div class="form-group">
+            <label class="form-label" for="order-name">Получатель (ФИО) *</label>
+            <input class="form-input" type="text" id="order-name" name="fullname" required placeholder="Иванова Анна Сергеевна">
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="order-phone">Телефон *</label>
+            <input class="form-input" type="tel" id="order-phone" name="phone" required placeholder="+7 (999) 123-45-67">
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="order-delivery">Способ доставки *</label>
+            <select class="form-input" id="order-delivery" name="delivery" required>
+              <option value="courier">Курьером с примеркой (бесплатно)</option>
+              <option value="pickup">Самовывоз из шоурума FASHION</option>
+              <option value="post">Пункт выдачи заказов</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="order-address">Адрес доставки *</label>
+            <input class="form-input" type="text" id="order-address" name="address" required placeholder="г. Москва, ул. Тверская, д. 12, кв. 45">
+          </div>
+          <button type="submit" class="button button_theme_primary">Подтвердить заказ</button><p class="notice" id="checkout-message" role="status" hidden></p>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__info">
+        <div class="footer__brand">FASHION</div>
+        <p class="footer__copy">Complete your style with awesome clothes from us.</p>
+        <div class="footer__socials">
+          <a href="contacts.html" aria-label="Facebook"><img src="fb.png" alt="Facebook"></a>
+          <a href="contacts.html" aria-label="Instagram"><img src="ig.png" alt="Instagram"></a>
+          <a href="contacts.html" aria-label="Twitter"><img src="tw.png" alt="Twitter"></a>
+          <a href="contacts.html" aria-label="LinkedIn"><img src="in.png" alt="LinkedIn"></a>
+        </div>
+      </div>
+
+      <div class="footer__columns">
+        <div>
+          <h3 class="footer__heading">Разделы</h3>
+          <ul class="footer__list">
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="catalog.html">Каталог</a></li>
+            <li><a href="cart.html">Корзина</a></li>
+            <li><a href="contacts.html">Контакты</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer__heading">Покупателям</h3>
+          <ul class="footer__list">
+            <li><a href="catalog.html#size-table">Таблица размеров</a></li>
+            <li><a href="cart.html">Оформление заказа</a></li>
+            <li><a href="account.html">Личный кабинет</a></li>
+            <li><a href="privacy.html" target="_blank" rel="noopener">Политика конфиденциальности</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

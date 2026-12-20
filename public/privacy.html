@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FASHION — Политика конфиденциальности</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="header__logo">
+        <img class="header__logo-icon" src="logo_f.png" alt="FASHION logo">
+        <span>FASHION</span>
+      </a>
+      <button class="header__burger burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="main-nav">
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+      </button>
+      <nav class="header__nav nav" id="main-nav">
+        <ul class="nav__list">
+          <li class="nav__item"><a href="index.html" class="nav__link">ГЛАВНАЯ</a></li>
+          <li class="nav__item"><a href="catalog.html" class="nav__link">КАТАЛОГ</a></li>
+          <li class="nav__item"><a href="cart.html" class="nav__link">КОРЗИНА <span id="cart-count"></span></a></li>
+          <li class="nav__item"><a href="contacts.html" class="nav__link">КОНТАКТЫ</a></li>
+          <li class="nav__item"><a href="account.html" id="account-link" class="button button_theme_primary button_size_s">ВОЙТИ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main"><div class="container"><section class="section"><h1 class="section__title">ПОЛИТИКА КОНФИДЕНЦИАЛЬНОСТИ</h1><div class="info-box"><p>Учебный интернет-магазин FASHION. Данные используются для регистрации, обработки учебных заказов и обращений. В локальной базе сохраняются имя, email, хэш пароля, сведения о заказах и действиях. Пароли в открытом виде не хранятся. Не вводите реальные платёжные данные. Для удаления учебных данных обратитесь к администратору. Данные не передаются сторонним сервисам приложением; встроенная карта загружается с OpenStreetMap.</p><p><a download href="privacy.txt" class="button button_theme_primary">Скачать документ</a></p></div></section></div></main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__info">
+        <div class="footer__brand">FASHION</div>
+        <p class="footer__copy">Complete your style with awesome clothes from us.</p>
+        <div class="footer__socials">
+          <a href="contacts.html" aria-label="Facebook"><img src="fb.png" alt="Facebook"></a>
+          <a href="contacts.html" aria-label="Instagram"><img src="ig.png" alt="Instagram"></a>
+          <a href="contacts.html" aria-label="Twitter"><img src="tw.png" alt="Twitter"></a>
+          <a href="contacts.html" aria-label="LinkedIn"><img src="in.png" alt="LinkedIn"></a>
+        </div>
+      </div>
+
+      <div class="footer__columns">
+        <div>
+          <h3 class="footer__heading">Разделы</h3>
+          <ul class="footer__list">
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="catalog.html">Каталог</a></li>
+            <li><a href="cart.html">Корзина</a></li>
+            <li><a href="contacts.html">Контакты</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer__heading">Покупателям</h3>
+          <ul class="footer__list">
+            <li><a href="catalog.html#size-table">Таблица размеров</a></li>
+            <li><a href="cart.html">Оформление заказа</a></li>
+            <li><a href="account.html">Личный кабинет</a></li>
+            <li><a href="privacy.html" target="_blank" rel="noopener">Политика конфиденциальности</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

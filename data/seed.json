@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "name": "Платье вечернее Blush Silk",
+    "short_description": "Лёгкий шифон с драпировкой, размеры XS–L",
+    "description": "Лёгкий шифон с драпировкой, размеры XS–L. Модель из коллекции FASHION.",
+    "price": 8900,
+    "image": "cat_pink_dress.jpg",
+    "available": 5,
+    "category_id": 1
+  },
+  {
+    "id": 2,
+    "name": "Платье Velvet Wine",
+    "short_description": "Приталенный силуэт с объёмными рукавами, XS–M",
+    "description": "Приталенный силуэт с объёмными рукавами, XS–M. Модель из коллекции FASHION.",
+    "price": 6490,
+    "image": "cat_burgundy_dress.jpg",
+    "available": 8,
+    "category_id": 1
+  },
+  {
+    "id": 3,
+    "name": "Футболка Fantastic Cat",
+    "short_description": "100% органический хлопок, оверсайз S–XL",
+    "description": "100% органический хлопок, оверсайз S–XL. Модель из коллекции FASHION.",
+    "price": 2790,
+    "image": "cat_cat_tee.jpg",
+    "available": 12,
+    "category_id": 1
+  },
+  {
+    "id": 4,
+    "name": "Ветровка Urban Wind",
+    "short_description": "Ветрозащитная ткань с капюшоном, размеры S–XL",
+    "description": "Ветрозащитная ткань с капюшоном, размеры S–XL. Модель из коллекции FASHION.",
+    "price": 7200,
+    "image": "cat_windbreaker.jpg",
+    "available": 6,
+    "category_id": 3
+  },
+  {
+    "id": 5,
+    "name": "Тренч Sand Classic",
+    "short_description": "Двубортный крой, водоотталкивающий хлопок, XS–L",
+    "description": "Двубортный крой, водоотталкивающий хлопок, XS–L. Модель из коллекции FASHION.",
+    "price": 11490,
+    "image": "cat_trench.jpg",
+    "available": 9,
+    "category_id": 3
+  },
+  {
+    "id": 6,
+    "name": "Бомбер Warm Shearling",
+    "short_description": "Утеплённая подкладка из экомеха, оверсайз S–XL",
+    "description": "Утеплённая подкладка из экомеха, оверсайз S–XL. Модель из коллекции FASHION.",
+    "price": 9600,
+    "image": "cat_bomber.jpg",
+    "available": 7,
+    "category_id": 3
+  },
+  {
+    "id": 7,
+    "name": "Свитшот Dusty Blue",
+    "short_description": "Плотный футер без начёса, свободный крой, XS–XL",
+    "description": "Плотный футер без начёса, свободный крой, XS–XL. Модель из коллекции FASHION.",
+    "price": 4390,
+    "image": "cat_sweatshirt.jpg",
+    "available": 10,
+    "category_id": 2
+  },
+  {
+    "id": 8,
+    "name": "Кардиган Milk Knit",
+    "short_description": "Хлопковая пряжа, V-образный вырез, размеры XS–L",
+    "description": "Хлопковая пряжа, V-образный вырез, размеры XS–L. Модель из коллекции FASHION.",
+    "price": 5490,
+    "image": "cat_cardigan.jpg",
+    "available": 8,
+    "category_id": 2
+  },
+  {
+    "id": 9,
+    "name": "Зип-худи Shadow Black",
+    "short_description": "Мягкий трикотаж на молнии, оверсайз S–XL",
+    "description": "Мягкий трикотаж на молнии, оверсайз S–XL. Модель из коллекции FASHION.",
+    "price": 4890,
+    "image": "cat_zip_hoodie.jpg",
+    "available": 11,
+    "category_id": 2
+  }
+]
